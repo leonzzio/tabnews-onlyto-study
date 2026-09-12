@@ -1,0 +1,30 @@
+{
+  "name": "tabnews-onlyto-study",
+  "version": "1.0.0",
+  "description": "Esse repositório tem o intuito de guardar a minha versão do tabnews que estou usando para estudar!",
+  "main": "index.js",
+  "scripts": {
+
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "next dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leonzzio/tabnews-onlyto-study.git"
+  },
+  "keywords": [
+    "tabnews",
+    "curso"
+  ],
+  "author": "leonzzio",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/leonzzio/tabnews-onlyto-study/issues"
+  },
+  "homepage": "https://github.com/leonzzio/tabnews-onlyto-study#readme",
+  "dependencies": {
+    "next": "^13.1.6",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
